@@ -155,6 +155,7 @@
     display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
   }
   footer p { margin: 0; }
+  footer .financiacion { flex-basis: 100%; font-size: 12px; opacity: 0.85; }
 
   @media (max-width: 920px) {
     .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 36px; }
@@ -240,8 +241,9 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Talaia</p>
+      <p>&copy; 2026 Talaia. <span data-i18n="autor">Autor:</span> <a href="https://orcid.org/0000-0002-3296-2752" rel="author">Vitor da Silva</a></p>
       <p data-i18n="creditos">Imagen: captura del prototipo (simulación de ejemplo). Satélite: Esri World Imagery; combustible: ZAFM Europe v1.0 (CC BY 4.0). Música del vídeo: Kevin MacLeod (incompetech.com), CC BY 4.0.</p>
+      <p class="financiacion"><span data-i18n="proyecto">Proyecto FACTOS.</span> This work has been granted by the Ministerio de Ciencia, Innovación y Universidades (MICIU) AEI/10.13039/501100011033 under contract PID2023-146193OB-I00.</p>
     </footer>
   </div>
 
@@ -262,6 +264,8 @@
         f3: "A peu o en cotxe, per preparar el pla municipal.",
         f4t: "Realitat virtual",
         f4: "Formació i simulacres sobre el terreny, amb ulleres. En proves.",
+        autor: "Autor:",
+        proyecto: "Projecte FACTOS.",
         demot: "Mira el prototip en acció",
         demop: "Vídeo de 2:35 enregistrat amb el prototip real, amb narració en català.",
         creditos: "Imatge: captura del prototip (simulació d'exemple). Satèl·lit: Esri World Imagery; combustible: ZAFM Europe v1.0 (CC BY 4.0). Música del vídeo: Kevin MacLeod (incompetech.com), CC BY 4.0."
